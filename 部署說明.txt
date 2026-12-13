@@ -1,0 +1,28 @@
+微醺療癒之夜 — 純靜態網站
+
+入口：index.html
+檔案：css/style.css、js/main.js、images/（活動照片）
+
+部署 Apache：
+1. 解壓縮本檔案。
+2. 將 index.html、css、js、images 放在同一個網站目錄中。
+3. 把這些檔案上傳到 Apache 的網站根目錄（例如 htdocs），或子目錄。
+4. 以瀏覽器開啟網站的網址或 /index.html 即可。
+5. 不需要 npm install、不需要編譯、不需要 Node.js、不需要資料庫。
+6. 不需要 .htaccess 或網址重寫規則。
+
+本機預覽：
+直接雙擊 index.html，用現代瀏覽器開啟。
+圖片、CSS 與 JavaScript 均為相對路徑，無外部程式庫或字型依賴。
+Google 報名表單及 Google 地圖需要網路連線。
+
+編輯：
+活動文字與 Google 表單網址：index.html
+顏色、版面與 RWD 設定：css/style.css
+手機導覽選單：js/main.js
+
+活動資料由您提供；介紹段落與流程下方的短句是本次撰寫的宣傳文案。
+此網站不會收集個人資料，報名在您提供的 Google 表單進行。
+實際報名表單是否開放、是否能成功送出，需要由主辦單位確認。
+
+本下載版不包含任何 React、Next.js、Node.js 或 Lovable 執行依賴。
